@@ -5,7 +5,7 @@ jupy# Sleep Quality and Disorder Detection Using Wearable Data
 * **Registration Number:** 23/04873
 * **Supervisor:** Rufus Kigera
 * **Course:** Bachelor of Science in Data Science (BDS4105)
-* **Institution:** Final Year Project 1
+* **Institution:** Final Year Project 2
 
 ---
 
@@ -27,7 +27,7 @@ The system classifies sleep health into three categories:
 
 ## 🛠 Technical Stack
 * **Language:** Python 3.9+
-* **Frontend/Dashboard:** Streamlit
+* **Frontend/Dashboard:** React
 * **Data Processing:** Pandas, NumPy, SQL
 * **Machine Learning & Interpretability:** 
 - Predictive Models: Logistic Regression, Random Forest, XGBoost
