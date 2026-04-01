@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# --- AI/Lovable specific ---
+.lovable/
+plan.md
+
+# --- Python / Data Science specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+ENV/
+*.ipynb_checkpoints
+
+# --- Data specific (Important!) ---
+# Don't upload massive datasets if they are over 50MB
+*.csv
+*.xlsx
+# But if you want to include your specific Sleep dataset, 
+# ignore this line or use: !Sleep_health_and_lifestyle_dataset.csv
+
+# --- MacOS/Linux system files ---
+.DS_Store
+.directory
+!Sleep_health_and_lifestyle_dataset.csv
